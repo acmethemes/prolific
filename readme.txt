@@ -43,7 +43,6 @@ The exceptions to license are as follows:
 
 == Screenshots ==
 
-* https://pixabay.com/en/stock-iphone-business-mobile-phone-624712/ and https://pixabay.com/en/office-freelancer-computer-business-620823/ - License CC0 Public Domain
 
 
 == Changelog ==
